@@ -3,6 +3,7 @@ import { Mail, Building2, Briefcase, Calendar } from "lucide-react";
 import { Panel, SectionLabel, Badge, LoadingState } from "../../components/ui/Primitives";
 import { StatusBadge } from "../../components/ui/StatusBadge";
 import { IllustratedAvatar } from "../../components/avatar/IllustratedAvatar";
+import { ChangePasswordCard } from "../../components/account/ChangePasswordCard";
 import { endpoints, type Member, type IdentityCard, type Department, type Role } from "../../lib/api";
 
 const TYPE_LABEL: Record<string, string> = {
@@ -72,6 +73,8 @@ export function Profile() {
           even if your department or role changes.
         </p>
       </Panel>
+
+      <ChangePasswordCard />
     </div>
   );
 }

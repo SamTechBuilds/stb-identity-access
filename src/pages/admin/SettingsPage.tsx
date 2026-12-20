@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Panel, Button, SectionLabel, LoadingState } from "../../components/ui/Primitives";
+import { ChangePasswordCard } from "../../components/account/ChangePasswordCard";
 import { endpoints, type CompanySettings } from "../../lib/api";
 
 export function SettingsPage() {
@@ -69,6 +70,8 @@ export function SettingsPage() {
           {saving ? "Saving…" : "Save changes"}
         </Button>
       </div>
+
+      <ChangePasswordCard />
     </div>
   );
 }
