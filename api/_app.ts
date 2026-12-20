@@ -369,3 +369,4 @@ app.patch("/settings", async (c) => {
     .returning();
   return c.json(updated);
 });
+
