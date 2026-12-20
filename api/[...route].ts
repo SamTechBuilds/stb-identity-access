@@ -1,4 +1,4 @@
-import { app } from "./app";
+import { app } from "./_app";
 
 // Vercel's Node.js runtime (18+) accepts a Web-standard
 // fetch(request: Request): Promise<Response> handler directly, so Hono's
