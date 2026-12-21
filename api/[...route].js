@@ -4,6 +4,9 @@ var __export = (target, all) => {
     __defProp(target, name, { get: all[name], enumerable: true });
 };
 
+// server-lib/entry.ts
+import { handle } from "hono/vercel";
+
 // server-lib/app.ts
 import { Hono } from "hono";
 import { cors } from "hono/cors";
@@ -762,10 +765,10 @@ app.patch("/settings", async (c) => {
   return c.json(updated);
 });
 
-// api/route.ts
+// server-lib/entry.ts
 var config = { runtime: "nodejs" };
-var route_default = app.fetch;
+var entry_default = handle(app);
 export {
   config,
-  route_default as default
+  entry_default as default
 };
