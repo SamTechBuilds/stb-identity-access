@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "api:dev": "tsx watch dev/server.ts",
-    "build": "tsc -b && vite build",
+    "build": "npm run build:api && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
     "db:generate": "drizzle-kit generate",
@@ -14,7 +14,8 @@
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "db:seed": "tsx db/seed.ts",
-    "db:bootstrap-admin": "tsx db/bootstrap-admin.ts"
+    "db:bootstrap-admin": "tsx db/bootstrap-admin.ts",
+    "build:api": "esbuild server-lib/entry.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/[...route].js --external:@hono/node-server --external:@neondatabase/serverless --external:better-auth --external:better-auth/* --external:cloudinary --external:clsx --external:dotenv --external:drizzle-orm --external:drizzle-orm/* --external:hono --external:hono/* --external:lucide-react --external:qrcode.react --external:react --external:react-dom --external:react-router-dom --external:ws --external:node:*"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.13",
@@ -45,7 +46,8 @@
     "tailwindcss": "^3.4.19",
     "tsx": "^4.23.16",
     "typescript": "~7.0.2",
-    "vite": "^8.4.3"
+    "vite": "^8.4.3",
+    "esbuild": "^0.27.5"
   },
   "allowScripts": {
     "esbuild@0.18.20": true,
