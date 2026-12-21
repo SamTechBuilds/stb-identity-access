@@ -15,10 +15,11 @@
     "db:studio": "drizzle-kit studio",
     "db:seed": "tsx db/seed.ts",
     "db:bootstrap-admin": "tsx db/bootstrap-admin.ts",
-    "build:api": "esbuild server-lib/entry.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/[...route].js --external:@hono/node-server --external:@neondatabase/serverless --external:better-auth --external:better-auth/* --external:cloudinary --external:clsx --external:dotenv --external:drizzle-orm --external:drizzle-orm/* --external:hono --external:hono/* --external:lucide-react --external:qrcode.react --external:react --external:react-dom --external:react-router-dom --external:ws --external:node:*"
+    "build:api": "esbuild server-lib/entry.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/[...route].js --external:@hono/node-server --external:@hono/vercel --external:@neondatabase/serverless --external:better-auth --external:better-auth/* --external:cloudinary --external:clsx --external:dotenv --external:drizzle-orm --external:drizzle-orm/* --external:hono --external:hono/* --external:lucide-react --external:qrcode.react --external:react --external:react-dom --external:react-router-dom --external:ws --external:node:*"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.13",
+    "@hono/vercel": "^1.0.1",
     "@neondatabase/serverless": "^1.2.2",
     "better-auth": "^1.7.30",
     "cloudinary": "^2.12.0",
