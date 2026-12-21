@@ -5,7 +5,7 @@ var __export = (target, all) => {
 };
 
 // server-lib/entry.ts
-import { handle } from "hono/vercel";
+import { handle } from "@hono/vercel";
 
 // server-lib/app.ts
 import { Hono } from "hono";
