@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
-import type { AnyDb } from "../../db/client";
-import { auditLogs } from "../../db/schema";
+import type { AnyDb } from "../db/client";
+import { auditLogs } from "../db/schema";
 
 export async function logAction(
   tx: AnyDb,

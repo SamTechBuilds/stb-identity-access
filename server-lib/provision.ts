@@ -1,8 +1,8 @@
 import { randomBytes } from "node:crypto";
 import { eq, sql } from "drizzle-orm";
-import { auth } from "../../lib/auth";
-import { db } from "../../db/client";
-import { members, user } from "../../db/schema";
+import { auth } from "../lib/auth";
+import { db } from "../db/client";
+import { members, user } from "../db/schema";
 import { logAction } from "./audit";
 import { HttpError } from "./guards";
 

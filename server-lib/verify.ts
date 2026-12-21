@@ -1,6 +1,6 @@
 import { eq } from "drizzle-orm";
-import { db } from "../../db/client";
-import { cardIssuances, identityCards, members, departments } from "../../db/schema";
+import { db } from "../db/client";
+import { cardIssuances, identityCards, members, departments } from "../db/schema";
 
 export type PublicCardStatus = "active" | "suspended" | "expired" | "revoked";
 

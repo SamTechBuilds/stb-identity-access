@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
-import { db } from "../../db/client";
-import { identityCards, cardIssuances, members } from "../../db/schema";
-import { allocateIdentityNumber } from "../../db/numbering";
+import { db } from "../db/client";
+import { identityCards, cardIssuances, members } from "../db/schema";
+import { allocateIdentityNumber } from "../db/numbering";
 import { generateVerificationToken, logAction } from "./audit";
 import { HttpError } from "./guards";
 

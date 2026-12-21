@@ -4,10 +4,10 @@ import { eq, desc } from "drizzle-orm";
 import { auth } from "../lib/auth";
 import { db } from "../db/client";
 import { members, departments, roles, identityCards, cardIssuances, auditLogs, companySettings } from "../db/schema";
-import { requireAdmin, requireAuth, HttpError } from "./_lib/guards";
-import { issueCard, renewCard, setCardStatus } from "./_lib/cards";
-import { lookupByToken } from "./_lib/verify";
-import { createMemberWithLogin } from "./_lib/provision";
+import { requireAdmin, requireAuth, HttpError } from "./guards";
+import { issueCard, renewCard, setCardStatus } from "./cards";
+import { lookupByToken } from "./verify";
+import { createMemberWithLogin } from "./provision";
 import { createSignedUploadParams } from "../lib/cloudinary";
 
 export const app = new Hono().basePath("/api");
@@ -369,3 +369,4 @@ app.patch("/settings", async (c) => {
     .returning();
   return c.json(updated);
 });
+
