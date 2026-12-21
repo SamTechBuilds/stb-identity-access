@@ -4,7 +4,7 @@
 // Vite dev server proxying /api to it (see vite.config.ts).
 import "dotenv/config";
 import { serve } from "@hono/node-server";
-import { app } from "../api/_lib/app";
+import { app } from "../api/server/app";
 
 const port = Number(process.env.PORT ?? 8787);
 serve({ fetch: app.fetch, port }, () => {
