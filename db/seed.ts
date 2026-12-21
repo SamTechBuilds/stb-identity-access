@@ -13,7 +13,7 @@ import { eq } from "drizzle-orm";
 import { db } from "./client";
 import { departments, roles, members, identityCards, cardIssuances, companySettings } from "./schema";
 import { allocateIdentityNumber } from "./numbering";
-import { generateVerificationToken } from "../api/_lib/audit";
+import { generateVerificationToken } from "../server-lib/audit";
 
 async function main() {
   console.log("Seeding company settings...");
