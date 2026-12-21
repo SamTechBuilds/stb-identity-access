@@ -1,4 +1,4 @@
-import { app } from "./_lib/app";
+import { app } from "./server/app";
 
 export const config = { runtime: "nodejs" };
 
